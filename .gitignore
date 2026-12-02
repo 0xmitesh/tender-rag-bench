@@ -1,0 +1,21 @@
+# secrets and local state
+.env
+.env.*
+*.key
+.bench_state/
+
+# downloaded and generated data: never in git (see corpus/README.md)
+.cache/
+runs/
+corpus/tenders/
+corpus/pdfs/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/

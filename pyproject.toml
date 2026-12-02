@@ -1,0 +1,63 @@
+[project]
+name = "tender-rag-bench"
+version = "0.1.0"
+description = "Head-to-head evaluation of retrieval methods on public Indian tender documents"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "numpy>=1.26",
+    "httpx>=0.27",
+    "tzdata>=2026.6",
+]
+
+[project.optional-dependencies]
+# PDF text layer + page rendering for the OCR pipeline (pdfium, permissive license).
+ocr = ["pypdfium2>=4.30", "pillow>=10.0"]
+# The upstream density-rag arm, pinned by git commit (see [tool.uv.sources]).
+density = ["density-rag", "openai>=1.0", "faiss-cpu>=1.7"]
+# Local multilingual cross-encoder for the hybrid arm.
+rerank = ["sentence-transformers>=3.0"]
+
+[project.scripts]
+bench = "tender_bench.cli:main"
+
+[dependency-groups]
+dev = [
+    "tender-rag-bench[ocr,density]",
+    "pytest>=8.0",
+    "pytest-socket>=0.7",
+    "ruff>=0.6",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.uv.sources]
+# No tag and no PyPI release exist upstream: the commit SHA is the only pin.
+density-rag = { git = "https://github.com/theybash/density-rag", rev = "28a66264f34bd8937b4df1779cabaf725c810eca" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tender_bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --disable-socket --allow-unix-socket"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
