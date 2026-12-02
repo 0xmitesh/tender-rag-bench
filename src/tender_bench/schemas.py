@@ -30,6 +30,8 @@ class ManifestFile(Strict):
     wayback_url: str | None = None
     wayback_note: str | None = None
     sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
+    # First 12 hex chars of the hash the corpus scout saw on 2026-12-02 (cross-check only).
+    scout_sha12: str | None = Field(default=None, pattern=r"^[0-9a-f]{12}$")
     bytes: int | None = None
     pages: int | None = Field(default=None, ge=1)
     text_layer: TextLayer = "unknown"
