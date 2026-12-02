@@ -10,8 +10,10 @@ It owns exactly one thing: the head-to-head evaluation of retrieval methods on p
 Every method answers the same questions over the same documents, on the same model and the same budget.
 The model is held constant because methods compete on structure and design, not on the strength of the model behind them.
 A method never gets a better model to help it win.
-Each method is tuned to its best settings on the golden questions, and no held-out split is kept.
-The tuning is recorded with the run, and every published result is labeled in-sample and states how much tuning each method received.
+Each method is tuned to its best settings on a dev set, about 30% of the golden questions.
+The remaining test set is scored once per run and is the only basis for published results.
+No method is tuned on test questions.
+The tuning is recorded with the run, and every published result states how much tuning each method received.
 Where a method has an upstream implementation, it runs that code unchanged at a pinned version, so a result shows what a user would get.
 Contestants are the strongest credible options, and whatever the product does today always competes.
 A new method may join at any time, and the whole field is rerun under the same terms.
