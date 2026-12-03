@@ -1,0 +1,13 @@
+{
+  "upstream": "https://github.com/theybash/density-rag",
+  "commit": "28a66264f34bd8937b4df1779cabaf725c810eca",
+  "normalisation": "CRLF folded to LF before SHA-256",
+  "files": {
+    "__init__.py": "8457cf4b73a45c64af5a888bafe1db89f28a9e289bf513de801f0ee1223f875c",
+    "core.py": "06a503fa821e32f8953435299dfd5804ca347221b44c35cb5375ced5fe5e8f91",
+    "embeddings.py": "f249966bffb42abea7f08157356c122aedf06e6b749dbc2bbfa40f3cee1f01b4",
+    "heatmap.py": "f20b9d2406ad2927225dcec85768e6f62f39eb017f40a17b5f43de40012c504c",
+    "indexer.py": "027f0abd1d1748f3e3024ab0de0bdf6f487eee66c195e8afb0e0c9b992407985",
+    "prompts.py": "1bcf093fb5b350fbd842b4a6f4581a486fe0de027e54fa23d96b321f23100ada"
+  }
+}
