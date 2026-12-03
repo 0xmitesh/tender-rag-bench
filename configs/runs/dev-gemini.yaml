@@ -1,0 +1,22 @@
+run_id: dev-gemini
+corpus_dir: corpus
+golden_dir: golden
+pricing_file: pricing/gemini-2026-12-02.yaml
+split: dev
+runs: 3
+concurrency: 1
+model:
+  provider: gemini_native
+  id: gemini-3.1-flash-lite
+  family: gemini
+embedding:
+  provider: openai_compat
+  id: gemini-embedding-001
+  family: gemini
+judge: null
+methods:
+  - name: density_upstream
+  - name: long_context_text
+  - name: hybrid
+reference_arms:
+  - name: long_context_pdf
