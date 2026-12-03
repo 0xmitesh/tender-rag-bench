@@ -6,7 +6,7 @@
 
 # downloaded and generated data: never in git (see corpus/README.md)
 .cache/
-runs/
+/runs/
 corpus/tenders/
 corpus/pdfs/
 
