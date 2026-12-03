@@ -1,6 +1,6 @@
 """OCR engines. The pipeline only sees the OcrEngine protocol, so the engine is swappable.
 
-TesseractEngine shells out to the tesseract CLI (pinned in ocr/Dockerfile for the release
+TesseractEngine shells out to the tesseract CLI (installed by ocr/Dockerfile for the release
 build). It reads the page PNG on stdin and parses TSV output, which gives per-word confidence.
 No manual fixing of OCR output is ever done (owner decision C4): what the engine returns is
 what every method sees.
@@ -109,7 +109,8 @@ class TesseractEngine:
         if not path:
             raise OcrUnavailable(
                 f"{self.cmd!r} not found on PATH. Build the pinned container: "
-                "`docker build -t tender-bench-ocr ocr/` and run the pipeline inside it."
+                "`docker build -f ocr/Dockerfile -t tender-bench-ocr .` and run the pipeline "
+                "inside it."
             )
         return path
 

@@ -151,4 +151,15 @@ def fetch_file(
 
 
 def make_client(timeout_s: float = 60.0) -> httpx.Client:
-    return httpx.Client(timeout=httpx.Timeout(timeout_s, connect=20.0), verify=True)
+    """HTTP client that verifies TLS against the operating system trust store.
+
+    Several issuer sites (for example nhidcl.com) serve an incomplete certificate chain. Browsers
+    and curl repair it by fetching the missing intermediate; the bundled certifi store does not.
+    truststore delegates to the OS verifier, so verification stays on and these hosts work.
+    """
+    import ssl
+
+    import truststore
+
+    ctx = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    return httpx.Client(timeout=httpx.Timeout(timeout_s, connect=20.0), verify=ctx)

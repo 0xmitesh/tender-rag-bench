@@ -1,0 +1,7 @@
+.git
+.cache
+.venv
+runs
+corpus/tenders
+dist
+__pycache__

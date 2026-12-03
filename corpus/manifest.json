@@ -1,0 +1,1582 @@
+{
+  "schema_version": 1,
+  "generated": "2026-12-02",
+  "terms_note": "No source grants an explicit licence to redistribute these PDFs. This repository holds URLs, SHA-256 hashes, Wayback links and a fetch script only. Source PDFs are never committed. The OCR text derived from them is published separately as a release asset; owners of any document can ask for its removal.",
+  "sources": [
+    "tender-rag-bench corpus scout, 2026-12-02 (C-series: URLs, page counts, 12-char hashes)",
+    "tender-rag-bench corpus gaps follow-up, 2026-12-02 (G-series full hashes, R-series)"
+  ],
+  "tenders": [
+    {
+      "tender_id": "C01",
+      "title": "One-time improvement Chandipur-Kanchanpur NH-44A, Tripura (RFP)",
+      "issuer": "NHIDCL (MoRTH)",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C01"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "personal_data_note": "Officer emails in sampled pages.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "RFP",
+          "url": "https://www.nhidcl.com/sites/default/files/2025-09/1rfp.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202164425/https://www.nhidcl.com/sites/default/files/2025-09/1rfp.pdf",
+          "sha256": "6fc48c19b2a5cec64b86d362ced6dc1909c232adfe38bad11816f18a2fe782fb",
+          "scout_sha12": "6fc48c19b2a5",
+          "bytes": 1547617,
+          "pages": 103,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 102,
+            "empty": 1
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C04",
+      "title": "Finch Corner-Kaziphung NH-202 Manipur: NIT plus full RFP",
+      "issuer": "NHIDCL (MoRTH)",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C03",
+        "C04"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "personal_data_note": "Officer emails in RFP.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "NIT",
+          "url": "https://www.nhidcl.com/sites/default/files/2025-09/nit_20.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202164446/https://www.nhidcl.com/sites/default/files/2025-09/nit_20.pdf",
+          "sha256": "1eea03d93c13b35f5ff41be903d4eb28eb04fb4b89e47a88042c3cc96820f45c",
+          "scout_sha12": "1eea03d93c13",
+          "bytes": 181986,
+          "pages": 6,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 5,
+            "empty": 1
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f2",
+          "role": "main",
+          "title": "RFP",
+          "url": "https://www.nhidcl.com/sites/default/files/2025-09/rfp_24.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202164522/https://www.nhidcl.com/sites/default/files/2025-09/rfp_24.pdf",
+          "sha256": "b9d1e1db527231441e00bc489206e092bf4072dcb62eb110cb89345375c97d50",
+          "scout_sha12": "b9d1e1db5272",
+          "bytes": 1625550,
+          "pages": 168,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 162,
+            "empty": 6
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C07",
+      "title": "Balance work 2-lane NH-717A Package IVB, West Bengal (RFP)",
+      "issuer": "NHIDCL (MoRTH)",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C07"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "personal_data_note": "Officer emails in sampled pages.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "RFP",
+          "url": "https://www.nhidcl.com/sites/default/files/2026-05/rfp.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202164552/https://www.nhidcl.com/sites/default/files/2026-05/rfp.pdf",
+          "sha256": "e4aec9808c8c1c4c49cfedfe7b122a225d824a43bcc077ee9ddf15654d402422",
+          "scout_sha12": "e4aec9808c8c",
+          "bytes": 1351232,
+          "pages": 111,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 108,
+            "empty": 3
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C12",
+      "title": "Construction of BSI office building, Solan HP (CPWD NIT 05/2026-27)",
+      "issuer": "CPWD for BSI (MoEFCC)",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C12"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "NIT and bid document",
+          "url": "https://moef.gov.in/storage/tender/1786960880.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202164622/https://moef.gov.in/storage/tender/1786960880.pdf",
+          "sha256": "cdd12fbd552016e04d11c9cb8889d7b3b11f65f50a590d0ea729340d1fdf4db3",
+          "scout_sha12": "cdd12fbd5520",
+          "bytes": 1949514,
+          "pages": 236,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 236
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C14",
+      "title": "NRLM building floors at SIRD, Bhubaneswar (Tender Call Notice 03/2019-20)",
+      "issuer": "Odisha PR&DW Department",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C14"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender call notice and bid document",
+          "url": "https://khordha.odisha.gov.in/sites/default/files/2023-06/8_118.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "892ecd49a2043f0f75fe0baa09ff0cb0ab7d4c47b4d1df12478e83e7d7b66cee",
+          "scout_sha12": "892ecd49a204",
+          "bytes": 2407841,
+          "pages": 73,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 73
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C20",
+      "title": "Annual civil repair and maintenance, NITK Surathkal (3-cover)",
+      "issuer": "NITK Surathkal",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C20"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender document",
+          "url": "https://www.nitk.ac.in/document/attachments/10044/TenderDocument22.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202165033/https://www.nitk.ac.in/document/attachments/10044/TenderDocument22.pdf",
+          "sha256": "d5a1fe6ea296abdaa09d196edb2da52f72faefbef8bde243ea72e326c8542ee8",
+          "scout_sha12": "d5a1fe6ea296",
+          "bytes": 4210946,
+          "pages": 136,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 136
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C22",
+      "title": "Minor civil maintenance, IIT Kanpur IWD (bid document)",
+      "issuer": "IIT Kanpur",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C22"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Bid document",
+          "url": "https://iitk.ac.in/iwd/file/2026/08-Civil-D3-2026-27/Tenderdocument.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202165106/https://iitk.ac.in/iwd/file/2026/08-Civil-D3-2026-27/Tenderdocument.pdf",
+          "sha256": "57c63960d9348d685ce0553768432e22458f87c19c4b7e9a633d74f3550fed3d",
+          "scout_sha12": "57c63960d934",
+          "bytes": 1831513,
+          "pages": 115,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 115
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C05",
+      "title": "STMC restoration NH-244 Sinthantop-Vailoo (RFP)",
+      "issuer": "NHIDCL (MoRTH)",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "mixed",
+      "scout_ids": [
+        "C05"
+      ],
+      "ocr_policy": "auto",
+      "hard_case": "17 scanned annexure pages with no text layer.",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "RFP",
+          "url": "https://nhidcl.com/sites/default/files/2025-10/nit_2.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202165139/https://nhidcl.com/sites/default/files/2025-10/nit_2.pdf",
+          "sha256": "8b22a58d83141f82f46f9949f4941e88d5f985b0750ff25ac765d7d0600c5e63",
+          "scout_sha12": "8b22a58d8314",
+          "bytes": 11641809,
+          "pages": 118,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "empty": 25,
+            "ok": 93
+          },
+          "retrieved_at": "2026-12-02",
+          "notes": "17 raster pages with no text layer (scanned annexures)"
+        }
+      ]
+    },
+    {
+      "tender_id": "C15",
+      "title": "Day-care PHC building, Tarva, Sonepur (technical bid, detailed TCN)",
+      "issuer": "Zilla Parishad Sonepur, Odisha",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [
+        "C15"
+      ],
+      "ocr_policy": "force_ocr",
+      "hard_case": "100% raster; the embedded OCR layer is poor.",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Detailed tender call notice",
+          "url": "https://subarnapur.odisha.gov.in/sites/default/files/2023-09/2022093063.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "fdd05dab7d688483702ef09259fdb3df04f0256e3f7106cf54d88e65d6b45f1f",
+          "scout_sha12": "fdd05dab7d68",
+          "bytes": 3740496,
+          "pages": 53,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 53
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C17",
+      "title": "HP PWD works NITs with schedule of quantities (Palampur)",
+      "issuer": "HP PWD",
+      "category": "works",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [
+        "C17"
+      ],
+      "ocr_policy": "auto",
+      "hard_case": "100% raster; 27 pages have no text layer at all.",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Cover letter and NITs",
+          "url": "https://hppwd.hp.gov.in/sites/default/files/2026-07/Palampur.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "d58d71a93bceed3e17ed56eec35cf5d43ddd170dc644dbc253fd73df36673c75",
+          "scout_sha12": "d58d71a93bce",
+          "bytes": 7183653,
+          "pages": 52,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 25,
+            "empty": 27
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C44",
+      "title": "OSCSC handling contractor 2023-25, Jajpur",
+      "issuer": "Odisha State Civil Supplies Corporation (district office)",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [
+        "C44"
+      ],
+      "ocr_policy": "force_ocr",
+      "hard_case": "100% raster; embedded OCR is garbled.",
+      "corrigenda": false,
+      "personal_data_note": "Phone numbers and signature blocks in page images.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender document",
+          "url": "https://jajpur.odisha.gov.in/sites/default/files/2023-06/2023060230_0.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "d8505f1c334bafe3e8bbfa5af307422c800c7567f5201e44b68405c1767a4368",
+          "scout_sha12": "d8505f1c334b",
+          "bytes": 5955854,
+          "pages": 80,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 80
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C48",
+      "title": "OSCSC Level-I CMR transport, Sambalpur (DTCNSMC)",
+      "issuer": "Odisha State Civil Supplies Corporation (district office)",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [
+        "C48"
+      ],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Embedded OCR layer contains literal <br> tags.",
+      "corrigenda": false,
+      "personal_data_note": "Phone numbers and signature blocks in page images.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender document",
+          "url": "https://sambalpur.odisha.gov.in/sites/default/files/2025-07/DTCNSMC.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "f91e8d48495226181d07ed48783ab3e5cda9e58cfce7a7fb691a172fc4a85557",
+          "scout_sha12": "f91e8d484952",
+          "bytes": 13949701,
+          "pages": 75,
+          "text_layer": "garbled",
+          "text_layer_detail": {
+            "html_tags": 75
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C25",
+      "title": "Tablet PCs, 1982 nos, e-tender 2024-25",
+      "issuer": "Department of Agriculture, Odisha",
+      "category": "goods",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [
+        "C25"
+      ],
+      "ocr_policy": "force_ocr",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "E-tender document",
+          "url": "https://agri.odisha.gov.in/sites/default/files/2025-02/Tablet%20ETender.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "01dc0a1d508bd755b65e656122a7a1496530ff3159f1f3e9958c63024814092e",
+          "scout_sha12": "01dc0a1d508b",
+          "bytes": 898278,
+          "pages": 20,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 20
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C27",
+      "title": "20 C-band radars, global tender CPU/53/0725/1553",
+      "issuer": "IMD (MoES)",
+      "category": "goods",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C27"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Global tender document",
+          "url": "https://internal.imd.gov.in/tenders/20250726_td_317.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202170544/https://internal.imd.gov.in/tenders/20250726_td_317.pdf",
+          "sha256": "a0d4ce545b7375a0221d3afed293231053da418873bcca874f32b9a004461334",
+          "scout_sha12": "a0d4ce545b73",
+          "bytes": 5182965,
+          "pages": 329,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 317,
+            "low_alpha": 8,
+            "empty": 4
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C28",
+      "title": "IMD DGM tender enquiry 2023 (long, scanned annexure pages)",
+      "issuer": "IMD (MoES)",
+      "category": "goods",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "mixed",
+      "scout_ids": [
+        "C28"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender enquiry",
+          "url": "https://internal.imd.gov.in/tenders/20230801_td_299.pdf",
+          "wayback_note": "snapshot taken but snapshot bytes differ (sha256 c29bc1823a75 vs pinned 9985c7c870f0): https://web.archive.org/web/20250427231024/https://internal.imd.gov.in/tenders/20230801_td_299.pdf",
+          "sha256": "9985c7c870f0a1a61d85e472004748cac5f5cb8b03340f784a637e4c1bae82af",
+          "scout_sha12": "9985c7c870f0",
+          "bytes": 24921012,
+          "pages": 292,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 278,
+            "low_alpha": 8,
+            "empty": 6
+          },
+          "retrieved_at": "2026-12-02",
+          "notes": "30 raster pages with an OCR layer"
+        }
+      ]
+    },
+    {
+      "tender_id": "C37",
+      "title": "Creative and branding agency, India's BRICS-2026 presidency",
+      "issuer": "MEA",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C37"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "RFP",
+          "url": "https://www.mea.gov.in/Portal/Tender/6040_1/1_Presidency-RFP-1.pdf",
+          "wayback_url": "https://web.archive.org/web/20260608180946/https://www.mea.gov.in/Portal/Tender/6040_1/1_Presidency-RFP-1.pdf",
+          "sha256": "c74dc6f01fe6e607459a48149a23ab8d4f94214516a450f127de7640fd3f3cdc",
+          "scout_sha12": "c74dc6f01fe6",
+          "bytes": 435337,
+          "pages": 61,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 61
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C38",
+      "title": "Advertising agency, part sale of Government equity",
+      "issuer": "DIPAM (MoF)",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C38"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "RFP",
+          "url": "https://financialservices.gov.in/sites/default/files/2026-10/RFP_Ad-Agency.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202170649/https://financialservices.gov.in/sites/default/files/2026-10/RFP_Ad-Agency.pdf",
+          "sha256": "04c88bda4df0d8e85813e992b5be3c2280395670e61396ffffb5bc5282f3f41a",
+          "scout_sha12": "04c88bda4df0",
+          "bytes": 802365,
+          "pages": 40,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 40
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C41",
+      "title": "Standardised training modules and ToT for male elected representatives",
+      "issuer": "Ministry of Panchayati Raj",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C41"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "RFP",
+          "url": "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/01/20260101119804938.pdf",
+          "wayback_url": "https://web.archive.org/web/20260513014837/https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/01/20260101119804938.pdf",
+          "sha256": "ef129e04f6b1017f81c8107a2132fba52c08cb217beac54673b23d3040d443f5",
+          "scout_sha12": "ef129e04f6b1",
+          "bytes": 1027461,
+          "pages": 54,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 51,
+            "low_alpha": 3
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C30",
+      "title": "MP Forest: door frames and ventilators supply FY25-26 (Hindi)",
+      "issuer": "Forest Department, Mandla, Madhya Pradesh",
+      "category": "goods",
+      "languages": [
+        "hi"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C30"
+      ],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Hindi text layer is mojibake: must be OCRed from the page images.",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender notification",
+          "url": "https://mpforest.gov.in/intranet/Tender/Notification/notification2234.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "6c47789f00b7fa05760cc59f60478215ef670334f4c5152107b2cffa5baf40bf",
+          "scout_sha12": "6c47789f00b7",
+          "bytes": 795516,
+          "pages": 17,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 16,
+            "low_alpha": 1
+          },
+          "retrieved_at": "2026-12-02",
+          "notes": "Legacy-font mojibake in the text layer; the page images are fine."
+        }
+      ]
+    },
+    {
+      "tender_id": "C32",
+      "title": "ISRO SDSC e-NIT CMP-08/2026-27 (Hindi and English)",
+      "issuer": "DoS / ISRO",
+      "category": "goods",
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C32"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Detailed e-NIT",
+          "url": "https://www.isro.gov.in/media_isro/pdf/Tenders/2026/B2_Detailed_eNIT_cmp08_06112026.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202171117/https://www.isro.gov.in/media_isro/pdf/Tenders/2026/B2_Detailed_eNIT_cmp08_06112026.pdf",
+          "sha256": "4ec4f4bdd3e5a932e7bf51d20740d6aa18e01ebae910b16b766a384054038e9e",
+          "scout_sha12": "4ec4f4bdd3e5",
+          "bytes": 328138,
+          "pages": 8,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 8
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "C35",
+      "title": "ICMR GeM bid details sheet (bilingual)",
+      "issuer": "ICMR",
+      "category": "goods",
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C35"
+      ],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Devanagari glyphs doubled in the text layer.",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "GeM bid details",
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/Tender/1785498977_7861717.pdf",
+          "wayback_url": "https://web.archive.org/web/20261202171146/https://www.icmr.gov.in/icmrobject/uploads/Tender/1785498977_7861717.pdf",
+          "sha256": "0aaa33cd681a81dec431814c66659e320bd696f520fb02c761bbdccc820622ac",
+          "scout_sha12": "0aaa33cd681a",
+          "bytes": 94821,
+          "pages": 7,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "replacement": 2,
+            "ok": 5
+          },
+          "retrieved_at": "2026-12-02",
+          "notes": "Doubled Devanagari glyph layer."
+        }
+      ]
+    },
+    {
+      "tender_id": "C43",
+      "title": "Sale of waste papers, PAG (A&E) Odisha (4-page scan)",
+      "issuer": "Indian Audit and Accounts Department",
+      "category": "goods",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [
+        "C43"
+      ],
+      "ocr_policy": "force_ocr",
+      "corrigenda": false,
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender notice",
+          "url": "https://cag.gov.in/uploads/tenders/tenders-Tender-Notice-for-sale-of-waste-papers-of-this-office-068a599f495fa15-41590041.pdf",
+          "wayback_url": "https://web.archive.org/web/20260117013428/https://cag.gov.in/uploads/tenders/tenders-Tender-Notice-for-sale-of-waste-papers-of-this-office-068a599f495fa15-41590041.pdf",
+          "sha256": "3018c152392e03c0d973af69044507fdc5224200a1e1da369cb439c0145782a1",
+          "scout_sha12": "3018c152392e",
+          "bytes": 2973708,
+          "pages": 4,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 4
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "G1",
+      "title": "GEM/2025/B/5945744: 34,400 GPS radiosondes and ground systems",
+      "issuer": "IMD (MoES)",
+      "category": "goods",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C26",
+        "G1"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": true,
+      "personal_data_note": "Buyer email addresses and phone numbers appear in some files.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "base",
+          "title": "GeM bid document",
+          "url": "https://bidplus.gem.gov.in/showbidDocument/7517685",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "3b92ec6dd030c4eb18399ac3d5bcdf86ba17cf8c4def10f1089cae29aa9c93e1",
+          "scout_sha12": "3b92ec6dd030",
+          "bytes": 115974,
+          "pages": 9,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 9
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f2",
+          "role": "base",
+          "title": "RFP cum tender document",
+          "url": "https://mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/214676/54/78/703/CatalogAttrs/SpecificationDocument/2025/2/13/rfp_cum_tender_document_2025-02-13-11-36-54_331eb8795b9122ffb43c9413fdd00316.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "529db0c8f6a2ada31c69093f92d8d8456ffceabbde1f4849fb1f4e07547a5906",
+          "scout_sha12": "529db0c8f6a2",
+          "bytes": 7165856,
+          "pages": 152,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 140,
+            "low_alpha": 6,
+            "empty": 6
+          },
+          "retrieved_at": "2026-12-02",
+          "notes": "4 pages have no text layer."
+        },
+        {
+          "file_id": "f3",
+          "role": "corrigendum",
+          "title": "Corrigendum C1",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/3306898/7517685",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "25210226e1af7fceeb29e72c602bb11809e20d6e10f1fb91c3cef35c8694179d",
+          "scout_sha12": "25210226e1af",
+          "bytes": 125515,
+          "pages": 1,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 1
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "G2",
+      "title": "GEM/2026/B/7958712: High-end GPU servers (V2)",
+      "issuer": "IIT Kanpur",
+      "category": "goods",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C56",
+        "G2"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": true,
+      "personal_data_note": "Buyer email addresses and phone numbers appear in some files.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "base",
+          "title": "GeM bid document",
+          "url": "https://bidplus.gem.gov.in/showbidDocument/9803403",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "85ca7764b3843300e00e9dcb84278adf3d32a896e2edd5b1084773d947512f23",
+          "scout_sha12": "85ca7764b384",
+          "bytes": 167511,
+          "pages": 15,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 15
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f2",
+          "role": "attachment",
+          "title": "Technical specification",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/documentdownload/9803403/1787638709.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "e31bd207f710fb71adf96626c2268c617793c8c8ced18a7f5c643a8b2f26f485",
+          "scout_sha12": "e31bd207f710",
+          "bytes": 265434,
+          "pages": 4,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 4
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f3",
+          "role": "attachment",
+          "title": "Integrity pact",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Aug/GEM_2026_B_7958712/CL10360/IP_New_7aaa0eb8-7981-45c0-8a611787640335644_bajpaikk.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "713498c875bcdfd5622e9838200b50559ba054ef7161e8b1d829156418909ae3",
+          "scout_sha12": "713498c875bc",
+          "bytes": 2631826,
+          "pages": 9,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 9
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f4",
+          "role": "attachment",
+          "title": "Buyer ATC",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Aug/GEM_2026_B_7958712/CLM0010/4_ATC_U_1ebc9162-c65f-4603-ad0f1787640427066_bajpaikk.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "0a546cd1ed5a60733c85e094ef8f4a20a1c0ebcc7fb57278aa07abb865408b85",
+          "scout_sha12": "0a546cd1ed5a",
+          "bytes": 163449,
+          "pages": 5,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 5
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f5",
+          "role": "corrigendum",
+          "title": "Corrigendum C9",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/4580894/9803403",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "7d88ffb08c8fd8ff1f9046d2745b36abc6732065914441a5b1721586cac8d469",
+          "scout_sha12": "7d88ffb08c8f",
+          "bytes": 92523,
+          "pages": 8,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 8
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f6",
+          "role": "corrigendum",
+          "title": "Corrigendum C9 attachment: updated ATC and specification",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Sep/GEM_2026_B_7958712/CLM0010/ATC_Updt_cefe3efa-d68b-4cde-bf271789363190001_bajpaikk.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "c1261035f22d342509b0e69aeb79de0be694604d47218a850d2ddfb2bb933964",
+          "scout_sha12": "c1261035f22d",
+          "bytes": 260289,
+          "pages": 6,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 6
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "G3",
+      "title": "GEM/2025/B/5841471: Catering services at SBI establishments",
+      "issuer": "State Bank of India",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "C55",
+        "G3"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": true,
+      "personal_data_note": "Buyer email addresses and phone numbers appear in some files.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "base",
+          "title": "GeM bid document",
+          "url": "https://bidplus.gem.gov.in/showbidDocument/7400781",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "ef769c822da70c4791cb1dc22f432865cc73b917731518f22b788c05103b05cf",
+          "scout_sha12": "ef769c822da7",
+          "bytes": 103356,
+          "pages": 7,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 7
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f2",
+          "role": "base",
+          "title": "Catering RFP",
+          "url": "https://bidplus.gem.gov.in/resources/upload_nas/JanQ125/bidding/biddoc/bid-7400781/1737371936.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "d66bbfd81ce612b57a830baba4b60b093b74fcfa21d414626194e11792d4f54f",
+          "scout_sha12": "d66bbfd81ce6",
+          "bytes": 1065667,
+          "pages": 82,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 82
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f3",
+          "role": "corrigendum",
+          "title": "Corrigendum C1",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/3155673/7400781",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "e08c1895b301b8f0476e4d614d90a571ea46ccbf1f576451b77db8bcd0c5e134",
+          "scout_sha12": "e08c1895b301",
+          "bytes": 52553,
+          "pages": 3,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 3
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f4",
+          "role": "corrigendum",
+          "title": "Corrigendum C1 attachment: pre-bid replies and revised price break-up",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2025/Jan/GEM_2025_B_5841471/CLM0010/PBREV_5dc370d6-340a-499b-9fe21738154509819_buycon4429.sbis.mh@gembuyer.in.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "d3c4ab037d0e1ed27caadc749212241ebe3fda3d1d65fa16968ee5c88ee9022d",
+          "scout_sha12": "d3c4ab037d0e",
+          "bytes": 475420,
+          "pages": 15,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 15
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "G4",
+      "title": "GEM/2024/B/5391658: Integrated dashboard, REoI with two corrigenda",
+      "issuer": "Ministry of I&B, New Media Wing",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "mixed",
+      "scout_ids": [
+        "C42",
+        "G4"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": true,
+      "personal_data_note": "Buyer email addresses and phone numbers appear in some files.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "base",
+          "title": "GeM bid document",
+          "url": "https://bidplus.gem.gov.in/showbidDocument/6895995",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "619414f8c4d135e972ffa5a8663d00cde42f25c52c273a5552005a805953c99a",
+          "scout_sha12": "619414f8c4d1",
+          "bytes": 90226,
+          "pages": 5,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 5
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f2",
+          "role": "attachment",
+          "title": "Buyer document 2",
+          "url": "https://bidplus.gem.gov.in/resources/upload_nas/SepQ324/bidding/biddoc/bid-6895995/1726127607.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "68bc37bab6be8e2cc48005d012882c432866c13674955bd6c6b74545392274a8",
+          "scout_sha12": "68bc37bab6be",
+          "bytes": 34621,
+          "pages": 1,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 1
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f3",
+          "role": "attachment",
+          "title": "Buyer document 3",
+          "url": "https://bidplus.gem.gov.in/resources/upload_nas/SepQ324/bidding/biddoc/bid-6895995/1726127612.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "7a1108533fbf12f29caaa9a6c4a757ee7b31a67574bfd4b7c46f837235b47151",
+          "scout_sha12": "7a1108533fbf",
+          "bytes": 344585,
+          "pages": 1,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 1
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f4",
+          "role": "attachment",
+          "title": "Scanned buyer document 4",
+          "url": "https://bidplus.gem.gov.in/resources/upload_nas/SepQ324/bidding/biddoc/bid-6895995/1726127790.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "19de31dc6baf75c0c97f90a49818032a497e0b525cf63f155ab4975573d2ffe9",
+          "scout_sha12": "19de31dc6baf",
+          "bytes": 49213,
+          "pages": 1,
+          "text_layer": "none",
+          "text_layer_detail": {
+            "empty": 1
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f5",
+          "role": "base",
+          "title": "Integrated dashboard REoI",
+          "url": "https://bidplus.gem.gov.in/resources/upload_nas/SepQ324/bidding/biddoc/bid-6895995/1726127885.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "f68607478010f7d0a8dc895c2da46dd46be8cff7e3f82f13b3134040a22e90e5",
+          "scout_sha12": "f68607478010",
+          "bytes": 184029,
+          "pages": 22,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 22
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f6",
+          "role": "corrigendum",
+          "title": "Corrigendum C5",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/2914988/6895995",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "5de2af53073730f5cbfbe070d2ff00d6a7591d2921d6fa04f7670e5206fd2e3f",
+          "scout_sha12": "5de2af530737",
+          "bytes": 46005,
+          "pages": 2,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 2
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f7",
+          "role": "corrigendum",
+          "title": "Corrigendum C5 attachment: REoI corrigendum",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2024/Oct/GEM_2024_B_5391658/CLM0010/REoI_Corr_f1f00c93-4857-4da1-84a41729776349837_Buyernmw.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "dc6e6335c4c7d19017e721f1d3a9a5bcb851e59b2123f164513d765e166c1ac8",
+          "scout_sha12": "dc6e6335c4c7",
+          "bytes": 308096,
+          "pages": 23,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 23
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f8",
+          "role": "corrigendum",
+          "title": "Corrigendum C6",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/2917449/6895995",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "2e678b38951759aad38d21763f5359451491e9e4a1a34d436095c8cce0571688",
+          "scout_sha12": "2e678b389517",
+          "bytes": 46003,
+          "pages": 2,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 2
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f9",
+          "role": "corrigendum",
+          "title": "Corrigendum C6 attachment: REoI corrigendum",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2024/Oct/GEM_2024_B_5391658/CLM0010/REoI_Corr_50d55ac9-4443-4aa5-88911729856717193_Buyernmw.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "6450d26730118fe202d88e10ac31afe2188eefae5316af483c3131070f8c1b1c",
+          "scout_sha12": "6450d2673011",
+          "bytes": 285413,
+          "pages": 23,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 23
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "G5",
+      "title": "GEM/2026/B/8295622: Hiring of agency for IT projects (milestone based)",
+      "issuer": "National Fertilizers Ltd",
+      "category": "services",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "born_digital",
+      "scout_ids": [
+        "G5"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": true,
+      "personal_data_note": "Buyer email addresses and phone numbers appear in some files.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "base",
+          "title": "GeM bid document",
+          "url": "https://bidplus.gem.gov.in/showbidDocument/10190771",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "293276c023e6b567225ff40d932d86f4231a4e0f406725408f2ecf60b7f7a767",
+          "scout_sha12": "293276c023e6",
+          "bytes": 105922,
+          "pages": 7,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 7
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f2",
+          "role": "base",
+          "title": "NIT / IT projects RFP",
+          "url": "https://bidplus.gem.gov.in/resources/upload_nas/NovQ426/bidding/biddoc/bid-10190771/1795087616.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "5fc50daae95e0265f9e909865a177cf453cd2d7dc05ad0f6f2c909bc686746ae",
+          "scout_sha12": "5fc50daae95e",
+          "bytes": 2098609,
+          "pages": 73,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 72,
+            "low_alpha": 1
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f3",
+          "role": "attachment",
+          "title": "Buyer document 6",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/downloadBuyerDoc/10190771/17950880700509.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 520 without a snapshot",
+          "sha256": "ce0ebab53af9940027f38da2c1c702055d748e0dee031211e0fc69c7359cde18",
+          "scout_sha12": "ce0ebab53af9",
+          "bytes": 435031,
+          "pages": 2,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 2
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f4",
+          "role": "corrigendum",
+          "title": "Corrigendum C3",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/4798653/10190771",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "2c3a47b7cef464ea880a545e5f0f488b4290e981fe4b414ca43d9a0b83c03c8a",
+          "scout_sha12": "2c3a47b7cef4",
+          "bytes": 46770,
+          "pages": 2,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 2
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "G6",
+      "title": "GEM/2026/B/7880706: ICU ventilators (V2)",
+      "issuer": "AIIMS Jodhpur",
+      "category": "goods",
+      "languages": [
+        "en"
+      ],
+      "scan_type": "mixed",
+      "scout_ids": [
+        "G6"
+      ],
+      "ocr_policy": "auto",
+      "corrigenda": true,
+      "personal_data_note": "Buyer email addresses and phone numbers appear in some files.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "base",
+          "title": "GeM bid document",
+          "url": "https://bidplus.gem.gov.in/showbidDocument/9713790",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "47b5bf58a8bbfe8ac4cdfd2b46e2d23014468374851bec4ef1f5aad53413d417",
+          "scout_sha12": "47b5bf58a8bb",
+          "bytes": 168854,
+          "pages": 16,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 16
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f2",
+          "role": "attachment",
+          "title": "Integrity pact",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Aug/GEM_2026_B_7880706/CL10360/ip_86ec707d-2faa-47bc-bb5c1785997331403_aoadmin@aiimsjodhpur.edu.in.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "a6a53fa7baa6d5f2c1cf0a5b796e57e5ffb39795305c0d82a291ca2db2156752",
+          "scout_sha12": "a6a53fa7baa6",
+          "bytes": 142421,
+          "pages": 4,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 4
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f3",
+          "role": "attachment",
+          "title": "ICU ventilator specification",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Aug/GEM_2026_B_7880706/CLM0010/icuventi_401e8373-210f-42d8-b88f1785997734234_aoadmin@aiimsjodhpur.edu.in.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "a8fe427479758dbe955650311880cfd7c2879f65c31c6f7bc1d1e1e83be11ef5",
+          "scout_sha12": "a8fe42747975",
+          "bytes": 2465768,
+          "pages": 5,
+          "text_layer": "none",
+          "text_layer_detail": {
+            "empty": 5
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f4",
+          "role": "corrigendum",
+          "title": "Corrigendum C3",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/4563070/9713790",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "97c5a47c2c8949da440619e382a64562df7e823be3fcc405d7850aa12138958a",
+          "scout_sha12": "97c5a47c2c89",
+          "bytes": 65607,
+          "pages": 5,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 5
+          },
+          "retrieved_at": "2026-12-02"
+        },
+        {
+          "file_id": "f5",
+          "role": "corrigendum",
+          "title": "Corrigendum C3 attachment: ventilator specification corrigendum",
+          "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Sep/GEM_2026_B_7880706/CLM0010/icuv_cfc7cd92-ea03-4692-9e2e1788775778764_aoadmin@aiimsjodhpur.edu.in.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "1709ea83d62ed11775f3582d9375e0a66be961e1e8d20073dd919855be621553",
+          "scout_sha12": "1709ea83d62e",
+          "bytes": 2896775,
+          "pages": 7,
+          "text_layer": "partial",
+          "text_layer_detail": {
+            "ok": 2,
+            "empty": 5
+          },
+          "retrieved_at": "2026-12-02",
+          "notes": "5 of 7 pages have no text layer."
+        },
+        {
+          "file_id": "f6",
+          "role": "corrigendum",
+          "title": "Corrigendum C6",
+          "url": "https://bidplus.gem.gov.in/bidding/bid/showcorrigendumpdf/4596417/9713790",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 523 without a snapshot",
+          "sha256": "b9410519fbf8a683efb1126afd7489a7f431e5c0879883e287fc1d605bfeeb8b",
+          "scout_sha12": "b9410519fbf8",
+          "bytes": 66790,
+          "pages": 5,
+          "text_layer": "good",
+          "text_layer_detail": {
+            "ok": 5
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "R1",
+      "title": "Greater Chennai Corporation tender bulletin, Vol. 32 Issue 1598, 26-11-2026 (Tamil)",
+      "issuer": "Greater Chennai Corporation",
+      "category": "bulletin",
+      "languages": [
+        "ta",
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Weekly multi-tender bulletin, 100% scanned Tamil script.",
+      "corrigenda": false,
+      "personal_data_note": "Office file numbers; no personal phone numbers seen on inspected pages.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender bulletin 20261126",
+          "url": "https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261126.pdf",
+          "wayback_url": "https://web.archive.org/web/20261203141003/https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261126.pdf",
+          "sha256": "a6f82df3f629230df944285e26ccef5a04bdf44e2cbf7fb38faf25d9066e2c76",
+          "scout_sha12": "a6f82df3f629",
+          "bytes": 34635635,
+          "pages": 59,
+          "text_layer": "none",
+          "text_layer_detail": {
+            "empty": 59
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "R2",
+      "title": "Greater Chennai Corporation tender bulletin, 19-11-2026 (Tamil)",
+      "issuer": "Greater Chennai Corporation",
+      "category": "bulletin",
+      "languages": [
+        "ta",
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Weekly multi-tender bulletin, 100% scanned Tamil script.",
+      "corrigenda": false,
+      "personal_data_note": "Office file numbers; no personal phone numbers seen on inspected pages.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender bulletin 20261119",
+          "url": "https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261119.pdf",
+          "wayback_note": "no snapshot: Save Page Now returned HTTP 404 without a snapshot",
+          "sha256": "56136c8da1496b6d7f8d55e95eaa2949183e3623aa4d2c43228de6cbb27d97a4",
+          "scout_sha12": "56136c8da149",
+          "bytes": 38851874,
+          "pages": 66,
+          "text_layer": "none",
+          "text_layer_detail": {
+            "empty": 66
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "R3",
+      "title": "Greater Chennai Corporation tender bulletin, 12-11-2026 (Tamil)",
+      "issuer": "Greater Chennai Corporation",
+      "category": "bulletin",
+      "languages": [
+        "ta",
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Weekly multi-tender bulletin, 100% scanned Tamil script.",
+      "corrigenda": false,
+      "personal_data_note": "Office file numbers; no personal phone numbers seen on inspected pages.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender bulletin 20261112",
+          "url": "https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261112.pdf",
+          "wayback_url": "https://web.archive.org/web/20261203141123/https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261112.pdf",
+          "sha256": "a602b1e443e037caf07073f8de40ea8aef91c3798b33eb0f889a69b61efedd74",
+          "bytes": 26756910,
+          "pages": 46,
+          "text_layer": "none",
+          "text_layer_detail": {
+            "empty": 46
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "R4",
+      "title": "Greater Chennai Corporation tender bulletin, 05-11-2026 (Tamil)",
+      "issuer": "Greater Chennai Corporation",
+      "category": "bulletin",
+      "languages": [
+        "ta",
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Weekly multi-tender bulletin, 100% scanned Tamil script.",
+      "corrigenda": false,
+      "personal_data_note": "Office file numbers; no personal phone numbers seen on inspected pages.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender bulletin 20261105",
+          "url": "https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261105.pdf",
+          "wayback_url": "https://web.archive.org/web/20261203141202/https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261105.pdf",
+          "sha256": "4b7044bffccc6954cf68232e8453cdfd0862bfc6b0130a5792808dee6b787866",
+          "bytes": 36034444,
+          "pages": 60,
+          "text_layer": "none",
+          "text_layer_detail": {
+            "empty": 60
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "tender_id": "R5",
+      "title": "Greater Chennai Corporation tender bulletin, 29-10-2026 (Tamil)",
+      "issuer": "Greater Chennai Corporation",
+      "category": "bulletin",
+      "languages": [
+        "ta",
+        "en"
+      ],
+      "scan_type": "scanned",
+      "scout_ids": [],
+      "ocr_policy": "force_ocr",
+      "hard_case": "Weekly multi-tender bulletin, 100% scanned Tamil script.",
+      "corrigenda": false,
+      "personal_data_note": "Office file numbers; no personal phone numbers seen on inspected pages.",
+      "files": [
+        {
+          "file_id": "f1",
+          "role": "main",
+          "title": "Tender bulletin 20261029",
+          "url": "https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261029.pdf",
+          "wayback_url": "https://web.archive.org/web/20261203141246/https://www.chennaicorporation.gov.in/tender-bulletin/tenderBulletin/2026/20261029.pdf",
+          "sha256": "c460029c6bec85c9ba2deb038279e879d6178d2cda38afd4703002804cdeca6e",
+          "bytes": 29096818,
+          "pages": 50,
+          "text_layer": "none",
+          "text_layer_detail": {
+            "empty": 50
+          },
+          "retrieved_at": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}
